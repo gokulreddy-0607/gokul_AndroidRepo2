@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="card_transparent">#03000000</color>
+    <color name="orange">#FF8A00</color>
+    <color name="gold">#FFD700</color>
+    <color name="midnight_plum">#2E1A2F</color>
+    <color name="ink_violet">#3B234A</color>
+    <color name="obsidian_blue">#1F2A44</color>
+    <color name="mud_taupe">#7A6A5F</color>
+    <color name="muted_coral">#D67F6F</color>
+    <color name="green">#0E6F3C</color>
+    <color name="skyble">#87CEEB</color>
+    <!-- continue for rest -->
+
+
+</resources>

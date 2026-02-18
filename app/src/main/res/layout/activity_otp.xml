@@ -1,0 +1,133 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:forceDarkAllowed="false"
+        android:text="Enter OTP"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <!-- OTP BOXES -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="24dp">
+
+        <!-- BOX 1 -->
+        <EditText
+            android:id="@+id/otp1"
+            android:layout_width="48dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:gravity="center"
+            android:textSize="25sp"
+            android:textColor="@color/orange"
+            android:forceDarkAllowed="false"
+            android:textStyle="bold"
+            android:inputType="number"
+            android:maxLength="1"
+            android:background="@android:drawable/edit_text" />
+
+        <!-- BOX 2 -->
+        <EditText
+            android:id="@+id/otp2"
+            android:layout_width="48dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:textColor="@color/orange"
+            android:gravity="center"
+            android:textSize="25sp"
+            android:forceDarkAllowed="false"
+            android:textStyle="bold"
+            android:inputType="number"
+            android:maxLength="1"
+            android:background="@android:drawable/edit_text" />
+
+        <!-- BOX 3 -->
+        <EditText
+            android:id="@+id/otp3"
+            android:layout_width="48dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:gravity="center"
+             android:textColor="@color/orange"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:inputType="number"
+            android:maxLength="1"
+            android:background="@android:drawable/edit_text" />
+
+        <!-- BOX 4 -->
+        <EditText
+            android:id="@+id/otp4"
+            android:layout_width="48dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:gravity="center"
+            android:textSize="25sp"
+            android:textColor="@color/orange"
+            android:textStyle="bold"
+            android:forceDarkAllowed="false"
+            android:inputType="number"
+            android:maxLength="1"
+            android:background="@android:drawable/edit_text" />
+
+        <!-- BOX 5 -->
+        <EditText
+            android:id="@+id/otp5"
+            android:layout_width="48dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:gravity="center"
+            android:textColor="@color/orange"
+            android:forceDarkAllowed="false"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:inputType="number"
+            android:maxLength="1"
+            android:background="@android:drawable/edit_text" />
+
+        <!-- BOX 6 -->
+        <EditText
+            android:id="@+id/otp6"
+            android:layout_width="48dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:gravity="center"
+            android:textColor="@color/orange"
+            android:forceDarkAllowed="false"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:inputType="number"
+            android:maxLength="1"
+            android:background="@android:drawable/edit_text" />
+
+    </LinearLayout>
+
+    <!-- VERIFY BUTTON -->
+    <Button
+        android:id="@+id/btnVerify"
+        android:layout_width="match_parent"
+        android:forceDarkAllowed="false"
+        android:layout_height="wrap_content"
+        android:text="Verify OTP" />
+
+    <!-- PROGRESS -->
+    <ProgressBar
+        android:id="@+id/progressBarOtp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:visibility="gone"/>
+
+</LinearLayout>
